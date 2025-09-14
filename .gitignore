@@ -1,0 +1,52 @@
+# Laravel specific
+/vendor
+/node_modules
+/public/hot
+/public/storage
+/storage/*.key
+/storage/pail
+/storage/debugbar
+/storage/framework/cache/data
+/storage/framework/sessions
+/storage/framework/testing
+/storage/framework/views
+/bootstrap/cache
+
+# Environment files
+.env
+.env.backup
+.env.production
+Homestead.yaml
+Homestead.json
+
+# Logs & debug
+*.log
+phpunit.xml
+.phpunit.result.cache
+/.phpunit.cache
+
+# IDE / Editor configs
+/.idea
+/.vscode
+/.fleet
+/.zed
+.phpactor.json
+
+# Nova / Other
+/.nova
+/auth.json
+
+# Build artifacts
+/public/build
+/public/mix-manifest.json
+
+# OS / Misc
+.DS_Store
+Thumbs.db
+
+# Composer
+/composer.lock
+
+# Optional (cache / coverage)
+.phpunit.result.cache
+.phpactor.json
